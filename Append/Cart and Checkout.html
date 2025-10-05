@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="../bootstrap-5.3.3-dist/css/bootstrap.css">
+  <link rel="stylesheet" href="../bootstrap-5.3.3-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../bootstrap-5.3.3-dist/css/bootstrap-grid.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart & Checkout</title>
+<style>
+
+body{
+  background-image: linear-gradient( 135deg, rgb(84, 80, 80) 10%, rgb(0, 0, 0));
+  color: white;
+}
+
+img{
+  height: 100px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+.row {
+  display: -ms-flexbox; /* IE10 */
+  display: flex;
+  -ms-flex-wrap: wrap; /* IE10 */
+  flex-wrap: wrap;
+  margin: 0 -16px;
+}
+
+.col-25 {
+  -ms-flex: 25%; /* IE10 */
+  flex: 25%;
+}
+
+.col-50 {
+  -ms-flex: 50%; /* IE10 */
+  flex: 50%;
+
+}
+
+.col-75 {
+  -ms-flex: 75%; /* IE10 */
+  flex: 75%;
+}
+
+.col-25,
+.col-50,
+.col-75 {
+  padding: 0 16px;
+}
+
+.container {
+  background-color: #f2f2f2;
+  padding: 5px 20px 15px 20px;
+  border: 1px solid lightgrey;
+  border-radius: 3px;
+  
+}
+
+input[type=text] {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 12px;
+  border: none;
+  border-bottom: 2px solid rgb(180, 173, 173);
+  /* outline: none; */
+  border-radius: 5px;
+  background-color: black;
+}
+
+label {
+  margin-bottom: 10px;
+  display: block;
+}
+
+.icon-container {
+  margin-bottom: 20px;
+  padding: 7px 0;
+  font-size: 18px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+}
+
+.btn {
+  background-color: #e84545;
+  color: white;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  width: 100%;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.btn:hover {
+  background-color: #45a049;
+}
+
+span.price {
+  float: right;
+  color: #e84545;
+  padding-right: 25px;
+  padding-top: 2px;
+  font-size: larger;  
+}
+img{
+  border:  solid black 5px;
+
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other (and change the direction - make the "cart" column go on top) */
+@media (max-width: 800px) {
+  .row {
+    flex-direction: column-reverse;
+  }
+  .col-25 {
+    margin-bottom: 20px;
+  }
+}
+</style>
+</head>
+<!-- ----------------------------------------------------------------html----------------------------------------------------------  -->
+
+<body>
+  <form action="">
+  <div style="margin-left: 50px; margin-right: 50px; margin-top: 20px;">
+  <div class="row">
+    <div class="col-75">
+      <div class="container" style=" background-image: url('../cart\ bg\ 4.jpg');
+background-size: cover;">
+        <form action="/action_page.php">
+  
+          <div class="row">
+            <div class="col-50">
+              <h3>Billing Address</h3>
+              <label for="fname"><i class="fa fa-user"></i> Full Name</label>
+              <input type="text" id="fname" name="firstname" placeholder="Muhammad Ahmad">
+              <label for="email"><i class="fa fa-envelope"></i> Email</label>
+              <input type="text" id="email" name="email" placeholder="ahmadchoudhary@example.com">
+              <label for="adr"><i class="fa fa-address-card-o"></i> Address</label>
+              <input type="text" id="adr" name="address" placeholder="35 B block, DHA Phase 1">
+              <label for="city"><i class="fa fa-institution"></i> City</label>
+              <input type="text" id="city" name="city" placeholder="Lahore">
+  
+              <div class="row">
+                <div class="col-50">
+                  <label for="state">State</label>
+                  <input type="text" id="state" name="state" placeholder="NY">
+                </div>
+                <div class="col-50">
+                  <label for="zip">Zip</label>
+                  <input type="text" id="zip" name="zip" placeholder="10001">
+                </div>
+              </div>
+            </div>
+  
+            <div class="col-50">
+              <h3>Payment</h3>
+              <label for="fname">Accepted Cards</label>
+              <div class="icon-container">
+                <i class="fa fa-cc-visa" style="color:white;">Visa&nbsp;
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr01sHesONgpe3UTuGd0oMC5V4nucZNCfIiQ&s" alt="Not responding" style="height: 30px; width: 35px;"></i> &nbsp;&nbsp;&nbsp;
+                <i class="fa fa-cc-amex" style="color:goldenrod;">Credit Card&nbsp;
+                  <img src="https://cdn-icons-png.flaticon.com/128/13757/13757907.png" alt="Not responding" style="height: 35px; width: 35px;"></i>&nbsp;&nbsp;&nbsp;
+                <i class="fa fa-cc-mastercard" style="color:red;">Master Card 
+                  <img src="https://download.logo.wine/logo/Mastercard/Mastercard-Logo.wine.png" alt="Not responding" style="height: 30px; width: 40px;">
+                </i>
+                <!-- <i class="fa fa-cc-discover" style="color:orange;">Discover</i> -->
+              </div>
+              <label for="cname">Name on Card</label>
+              <input type="text" id="cname" name="cardname" placeholder="John More Doe">
+              <label for="ccnum">Credit card number</label>
+              <input type="text" id="ccnum" name="cardnumber" placeholder="1111-2222-3333-4444">
+              <label for="expmonth">Exp Month</label>
+              <input type="text" id="expmonth" name="expmonth" placeholder="September">
+  
+              <div class="row">
+                <div class="col-50">
+                  <label for="expyear">Exp Year</label>
+                  <input type="text" id="expyear" name="expyear" placeholder="2018">
+                </div>
+                <div class="col-50">
+                  <label for="cvv">CVV</label>
+                  <input type="text" id="cvv" name="cvv" placeholder="352">
+                </div>
+              </div>
+            </div>
+  
+          </div>
+          <label>
+            <input type="checkbox" checked="checked" name="sameadr"> Shipping address same as billing
+          </label>
+          <input type="submit" value="Continue to checkout" class="btn">
+        </form>
+      </div>
+    </div>
+  
+    <div class="col-25">
+      <div class="container" style="background-image: linear-gradient( 135deg, rgb(84, 80, 80) 10%, rgb(0, 0, 0));">
+        <h4>Cart
+          <span class="price" style="color:white">
+            <i class="fa fa-shopping-cart"></i>
+            <b>4</b>
+          </span>
+        </h4>
+        <p><a href="#"><img src="../accuracy-international 2.webp" alt="" ></a> <span class="price">$15</span></p>
+        <p><a href="#"><img src="../advance gun.avif"  alt=""></a> <span class="price">$5</span></p>
+        <p><a href="#"><img src="../Barrett M82 2.jpg" alt=""></a> <span class="price">$8</span></p>
+        <p><a href="#"><img src="../Colt Python 2.jpg" alt=""></a> <span class="price">$2</span></p>
+        <hr>
+        <p>Total <span class="price" style="color:#04AA6D;"><b>$30</b></span></p>
+      </div>
+    </div>
+  </div>
+</div>
+</form>
+</body>
+</html>
